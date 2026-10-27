@@ -1,5 +1,7 @@
 # 软件压缩与还原
 
+**简体中文** · [English](https://github.com/jackqiuai/cplus-cleaner/wiki/App-Compression-EN)
+
 [返回说明书首页](https://github.com/jackqiuai/cplus-cleaner/wiki)
 
 软件压缩使用 Windows 的透明压缩能力处理符合条件的安装文件。文件留在原路径，日常访问由 Windows 处理；它不是创建 ZIP，也不是软件搬家。

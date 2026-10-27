@@ -1,5 +1,7 @@
 # 聊天清理
 
+**简体中文** · [English](https://github.com/jackqiuai/cplus-cleaner/wiki/Chat-Cleanup-EN)
+
 [返回说明书首页](https://github.com/jackqiuai/cplus-cleaner/wiki)
 
 聊天清理将微信、QQ 和其他受支持客户端放到同一页面，按软件与类型汇总数据。它只适配明确的目录布局，不代表这些客户端的所有版本都能清理。

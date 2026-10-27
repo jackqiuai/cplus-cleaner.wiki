@@ -1,5 +1,7 @@
 # CPlus Cleaner 使用说明书
 
+**简体中文** · [English](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-EN)
+
 CPlus Cleaner 是面向 Windows 的开源磁盘清理与空间管理工具，提供 C盘清理、聊天清理、大文件搬家、软件搬家、软件压缩、重复文件清理、隐私清理、软件卸载、弹窗拦截和系统管理。
 
 **适用版本：1.1.0。文档更新：2026-10-28。** 本说明书依据[公开源码版本 623303b](https://github.com/jackqiuai/cplus-cleaner/tree/623303bd82f9bdcb5d30a80c8f4fccb9a901452f)整理。截图中的容量、软件数量及扫描结果仅作界面示意，以本机实际结果为准。

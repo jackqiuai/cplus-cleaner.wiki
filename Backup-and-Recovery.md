@@ -1,5 +1,7 @@
 # 备份、恢复、更新与移除
 
+**简体中文** · [English](https://github.com/jackqiuai/cplus-cleaner/wiki/Backup-and-Recovery-EN)
+
 [返回说明书首页](https://github.com/jackqiuai/cplus-cleaner/wiki)
 
 ## 哪些操作能还原

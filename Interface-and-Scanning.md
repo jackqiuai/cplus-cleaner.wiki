@@ -1,5 +1,7 @@
 # 界面与扫描
 
+**简体中文** · [English](https://github.com/jackqiuai/cplus-cleaner/wiki/Interface-and-Scanning-EN)
+
 [返回说明书首页](https://github.com/jackqiuai/cplus-cleaner/wiki)
 
 ## 功能入口

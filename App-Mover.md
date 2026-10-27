@@ -1,5 +1,7 @@
 # 软件搬家与还原
 
+**简体中文** · [English](https://github.com/jackqiuai/cplus-cleaner/wiki/App-Mover-EN)
+
 [返回说明书首页](https://github.com/jackqiuai/cplus-cleaner/wiki)
 
 软件搬家把符合条件的系统盘安装目录移到另一 NTFS 分区，并在原位置建立 Windows **目录联接（junction）**。程序仍可经原路径访问文件，实际数据保存在目标分区。

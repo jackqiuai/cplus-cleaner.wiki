@@ -1,5 +1,7 @@
 # 弹窗拦截
 
+**简体中文** · [English](https://github.com/jackqiuai/cplus-cleaner/wiki/Popup-Blocking-EN)
+
 [返回说明书首页](https://github.com/jackqiuai/cplus-cleaner/wiki)
 
 弹窗拦截根据已适配规则识别特定软件窗口，并执行相应动作。它是特定窗口规则工具，不是浏览器通用广告过滤器，也不能保证所有广告和弹窗都能拦截。

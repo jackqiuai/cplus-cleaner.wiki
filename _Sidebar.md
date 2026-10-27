@@ -1,4 +1,28 @@
-**CPlus Cleaner 使用说明书**
+**CPlus Cleaner User Manual / 使用说明书**
+
+[简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/Home) · [English](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-EN)
+
+**English**
+
+- [English manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-EN)
+- [Download and Quick Start](https://github.com/jackqiuai/cplus-cleaner/wiki/Getting-Started-EN)
+- [Interface and Scanning](https://github.com/jackqiuai/cplus-cleaner/wiki/Interface-and-Scanning-EN)
+- [Drive Cleanup](https://github.com/jackqiuai/cplus-cleaner/wiki/Disk-Cleanup-EN)
+- [Chat Cleanup](https://github.com/jackqiuai/cplus-cleaner/wiki/Chat-Cleanup-EN)
+- [Large File Mover](https://github.com/jackqiuai/cplus-cleaner/wiki/Large-Files-EN)
+- [App Mover and Restore](https://github.com/jackqiuai/cplus-cleaner/wiki/App-Mover-EN)
+- [App Compression and Restore](https://github.com/jackqiuai/cplus-cleaner/wiki/App-Compression-EN)
+- [Duplicate Cleanup](https://github.com/jackqiuai/cplus-cleaner/wiki/Duplicate-Files-EN)
+- [Privacy Cleanup](https://github.com/jackqiuai/cplus-cleaner/wiki/Privacy-Cleanup-EN)
+- [App Uninstaller](https://github.com/jackqiuai/cplus-cleaner/wiki/App-Uninstaller-EN)
+- [Popup Blocker](https://github.com/jackqiuai/cplus-cleaner/wiki/Popup-Blocking-EN)
+- [System Management](https://github.com/jackqiuai/cplus-cleaner/wiki/System-Management-EN)
+- [Settings and Activity Log](https://github.com/jackqiuai/cplus-cleaner/wiki/Settings-and-Logs-EN)
+- [Backup, Recovery, Updates, and Removal](https://github.com/jackqiuai/cplus-cleaner/wiki/Backup-and-Recovery-EN)
+- [FAQ and Troubleshooting](https://github.com/jackqiuai/cplus-cleaner/wiki/FAQ-EN)
+- [Running from Source and Reporting Issues](https://github.com/jackqiuai/cplus-cleaner/wiki/Developer-Guide-EN)
+
+**简体中文**
 
 - [说明书首页](https://github.com/jackqiuai/cplus-cleaner/wiki)
 - [下载与快速开始](https://github.com/jackqiuai/cplus-cleaner/wiki/Getting-Started)
@@ -18,4 +42,4 @@
 - [常见问题与排错](https://github.com/jackqiuai/cplus-cleaner/wiki/FAQ)
 - [源码运行与问题反馈](https://github.com/jackqiuai/cplus-cleaner/wiki/Developer-Guide)
 
-[下载](https://github.com/jackqiuai/cplus-cleaner/releases) · [源码](https://github.com/jackqiuai/cplus-cleaner) · [反馈](https://github.com/jackqiuai/cplus-cleaner/issues)
+[Download / 下载](https://github.com/jackqiuai/cplus-cleaner/releases) · [Source / 源码](https://github.com/jackqiuai/cplus-cleaner) · [Issues / 反馈](https://github.com/jackqiuai/cplus-cleaner/issues)

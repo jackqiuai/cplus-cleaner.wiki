@@ -1,5 +1,7 @@
 # 下载与快速开始
 
+**简体中文** · [English](https://github.com/jackqiuai/cplus-cleaner/wiki/Getting-Started-EN)
+
 [返回说明书首页](https://github.com/jackqiuai/cplus-cleaner/wiki)
 
 ## 运行要求

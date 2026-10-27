@@ -1,5 +1,7 @@
 # 系统管理
 
+**简体中文** · [English](https://github.com/jackqiuai/cplus-cleaner/wiki/System-Management-EN)
+
 [返回说明书首页](https://github.com/jackqiuai/cplus-cleaner/wiki)
 
 该页单独管理由 Windows 控制的系统项目，不把它们混入普通缓存可清理总额。先刷新读取状态，再选择需要的操作。

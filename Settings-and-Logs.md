@@ -1,5 +1,7 @@
 # 设置与操作记录
 
+**简体中文** · [English](https://github.com/jackqiuai/cplus-cleaner/wiki/Settings-and-Logs-EN)
+
 [返回说明书首页](https://github.com/jackqiuai/cplus-cleaner/wiki)
 
 通过程序菜单进入“设置”，调整选项后点击“保存设置”。当前任务运行时，应等待任务结束再保存。

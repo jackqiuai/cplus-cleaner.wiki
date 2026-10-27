@@ -1,5 +1,7 @@
 # C盘清理
 
+**简体中文** · [English](https://github.com/jackqiuai/cplus-cleaner/wiki/Disk-Cleanup-EN)
+
 [返回说明书首页](https://github.com/jackqiuai/cplus-cleaner/wiki)
 
 本功能按已支持规则整理 Windows 系统分区上的缓存、临时文件、日志及应用残留。名称中的“C盘”是常见称呼；实际使用 Windows 系统所在分区。
