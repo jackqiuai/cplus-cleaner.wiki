@@ -2,7 +2,7 @@
 
 **简体中文** · [English](https://github.com/jackqiuai/cplus-cleaner/wiki/Duplicate-Files-EN)
 
-[返回说明书首页](https://github.com/jackqiuai/cplus-cleaner/wiki)
+[返回说明书首页](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-ZH)
 
 本功能在选定目录内按文件大小和完整内容的 SHA-256 摘要识别重复文件，不以文件名相同作为判断依据。
 

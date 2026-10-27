@@ -1,55 +1,55 @@
-# CPlus Cleaner 使用说明书
+# CPlus Cleaner User Manual
 
-**简体中文** · [English](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-EN)
+**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-ZH)
 
-CPlus Cleaner 是面向 Windows 的开源磁盘清理与空间管理工具，提供 C盘清理、聊天清理、大文件搬家、软件搬家、软件压缩、重复文件清理、隐私清理、软件卸载、弹窗拦截和系统管理。
+CPlus Cleaner is an open-source Windows disk cleanup and storage management utility. It includes Drive Cleanup, Chat Cleanup, Large File Mover, App Mover, App Compression, Duplicate Cleanup, Privacy Cleanup, App Uninstaller, Popup Blocker, and System Management.
 
-**适用版本：1.1.0。文档更新：2026-10-28。** 本说明书依据[公开源码版本 623303b](https://github.com/jackqiuai/cplus-cleaner/tree/623303bd82f9bdcb5d30a80c8f4fccb9a901452f)整理。截图中的容量、软件数量及扫描结果仅作界面示意，以本机实际结果为准。
+**Applies to version 1.1.0. Updated October 28, 2026.** This manual describes [public source revision 623303b](https://github.com/jackqiuai/cplus-cleaner/tree/623303bd82f9bdcb5d30a80c8f4fccb9a901452f). Screenshots illustrate the interface; capacities, application counts, and scan results depend on your computer.
 
-[下载 Windows 版本](https://github.com/jackqiuai/cplus-cleaner/releases) · [项目源码](https://github.com/jackqiuai/cplus-cleaner) · [提交问题](https://github.com/jackqiuai/cplus-cleaner/issues)
+[Download for Windows](https://github.com/jackqiuai/cplus-cleaner/releases) · [Source code](https://github.com/jackqiuai/cplus-cleaner) · [Report an issue](https://github.com/jackqiuai/cplus-cleaner/issues)
 
-![CPlus Cleaner 中文首页](https://raw.githubusercontent.com/jackqiuai/cplus-cleaner/main/docs/images/home-zh.png)
+![CPlus Cleaner English home screen](https://raw.githubusercontent.com/jackqiuai/cplus-cleaner/main/docs/images/home-en.png)
 
-## 第一次使用
+## First use
 
-1. 阅读[下载与快速开始](https://github.com/jackqiuai/cplus-cleaner/wiki/Getting-Started)，下载 EXE 或便携 ZIP。
-2. 先从单独的“C盘清理”页面扫描，检查分类后再执行清理。
-3. 聊天附件、个人大文件先确认用途；需要保留的软件优先考虑搬家或压缩。
-4. 操作结束后查看结果与记录，需要还原时使用对应功能的专用记录。
+1. Read [Download and Quick Start](https://github.com/jackqiuai/cplus-cleaner/wiki/Getting-Started-EN), then download the EXE or portable ZIP.
+2. Start with a scan from the separate Drive Cleanup page. Review the categories before deleting anything.
+3. Check the purpose of chat attachments and personal large files. Consider moving or compressing applications you still use.
+4. Review each operation's results and records. Use the relevant feature's dedicated history when restoring supported operations.
 
-> **请先了解：** 文件清理和删除不经过回收站；聊天清理扫描后会默认勾选所有有容量的受支持分类，其中可能有图片、视频和接收文件。弹窗拦截页完整扫描后会自动启用部分受支持规则；首页采用该功能的完整扫描结果时也会启用。只想查看磁盘占用时，请先取消首页“弹窗拦截”的勾选。
+> **Before you begin:** Cleanup and file deletion bypass the Recycle Bin. Chat Cleanup automatically selects all supported categories with a nonzero size, which can include pictures, videos, and received files. A completed Popup Blocker scan automatically enables some supported rules; adopting its completed home-screen scan result does the same. If you only want to inspect disk usage, deselect Popup Blocker on the home screen first.
 
-## 完整目录
+## Complete contents
 
-| 阅读主题 | 内容 |
+| Topic | What it covers |
 | --- | --- |
-| [下载与快速开始](https://github.com/jackqiuai/cplus-cleaner/wiki/Getting-Started) | 系统要求、下载文件、首次启动、校验 |
-| [界面与扫描](https://github.com/jackqiuai/cplus-cleaner/wiki/Interface-and-Scanning) | 首页、功能入口、统计口径、取消操作 |
-| [C盘清理](https://github.com/jackqiuai/cplus-cleaner/wiki/Disk-Cleanup) | 扫描范围、时间筛选、分类选择与清理 |
-| [聊天清理](https://github.com/jackqiuai/cplus-cleaner/wiki/Chat-Cleanup) | 八款客户端、目录选择、缓存与附件的区别 |
-| [大文件搬家](https://github.com/jackqiuai/cplus-cleaner/wiki/Large-Files) | 大文件扫描、迁移、删除与记录 |
-| [软件搬家与还原](https://github.com/jackqiuai/cplus-cleaner/wiki/App-Mover) | NTFS 分区要求、目录联接、搬家与还原 |
-| [软件压缩与还原](https://github.com/jackqiuai/cplus-cleaner/wiki/App-Compression) | 透明压缩、实际占用、取消与解压 |
-| [重复文件清理](https://github.com/jackqiuai/cplus-cleaner/wiki/Duplicate-Files) | SHA-256 比较、保留副本、删除选择 |
-| [隐私清理](https://github.com/jackqiuai/cplus-cleaner/wiki/Privacy-Cleanup) | Windows 痕迹、浏览器历史、派生分类 |
-| [软件卸载](https://github.com/jackqiuai/cplus-cleaner/wiki/App-Uninstaller) | 单项/批量卸载、发布者界面、残留处理 |
-| [弹窗拦截](https://github.com/jackqiuai/cplus-cleaner/wiki/Popup-Blocking) | 默认启用行为、规则动作、开关与限制 |
-| [系统管理](https://github.com/jackqiuai/cplus-cleaner/wiki/System-Management) | 回收站、休眠、虚拟内存与组件存储 |
-| [设置与操作记录](https://github.com/jackqiuai/cplus-cleaner/wiki/Settings-and-Logs) | 语言、自启动、定时清理、托盘与日志 |
-| [备份、恢复、更新与移除](https://github.com/jackqiuai/cplus-cleaner/wiki/Backup-and-Recovery) | 本地数据、恢复能力、绿色版维护 |
-| [常见问题与排错](https://github.com/jackqiuai/cplus-cleaner/wiki/FAQ) | 无结果、权限、文件变化、失败处理 |
-| [源码运行与问题反馈](https://github.com/jackqiuai/cplus-cleaner/wiki/Developer-Guide) | 源码启动、构建说明、反馈模板和授权 |
+| [Download and Quick Start](https://github.com/jackqiuai/cplus-cleaner/wiki/Getting-Started-EN) | Requirements, downloads, first launch, checksums |
+| [Interface and Scanning](https://github.com/jackqiuai/cplus-cleaner/wiki/Interface-and-Scanning-EN) | Home screen, feature pages, statistics, cancellation |
+| [Drive Cleanup](https://github.com/jackqiuai/cplus-cleaner/wiki/Disk-Cleanup-EN) | Scan scope, date filters, category selection, deletion |
+| [Chat Cleanup](https://github.com/jackqiuai/cplus-cleaner/wiki/Chat-Cleanup-EN) | Eight clients, data folders, caches versus attachments |
+| [Large File Mover](https://github.com/jackqiuai/cplus-cleaner/wiki/Large-Files-EN) | Finding, moving, deleting, and locating large files |
+| [App Mover and Restore](https://github.com/jackqiuai/cplus-cleaner/wiki/App-Mover-EN) | NTFS requirements, junctions, migration, restoration |
+| [App Compression and Restore](https://github.com/jackqiuai/cplus-cleaner/wiki/App-Compression-EN) | Transparent compression, allocated space, decompression |
+| [Duplicate Cleanup](https://github.com/jackqiuai/cplus-cleaner/wiki/Duplicate-Files-EN) | SHA-256 comparison, retained copies, deletion |
+| [Privacy Cleanup](https://github.com/jackqiuai/cplus-cleaner/wiki/Privacy-Cleanup-EN) | Windows traces, browser history, derived categories |
+| [App Uninstaller](https://github.com/jackqiuai/cplus-cleaner/wiki/App-Uninstaller-EN) | Individual/batch uninstall, publisher dialogs, leftovers |
+| [Popup Blocker](https://github.com/jackqiuai/cplus-cleaner/wiki/Popup-Blocking-EN) | Automatic enabling, rule actions, switches, limitations |
+| [System Management](https://github.com/jackqiuai/cplus-cleaner/wiki/System-Management-EN) | Recycle Bin, hibernation, virtual memory, component store |
+| [Settings and Activity Log](https://github.com/jackqiuai/cplus-cleaner/wiki/Settings-and-Logs-EN) | Language, startup, scheduling, tray behavior, logs |
+| [Backup, Recovery, Updates, and Removal](https://github.com/jackqiuai/cplus-cleaner/wiki/Backup-and-Recovery-EN) | Local data, recovery limits, portable-version maintenance |
+| [FAQ and Troubleshooting](https://github.com/jackqiuai/cplus-cleaner/wiki/FAQ-EN) | Missing results, permissions, changed files, failures |
+| [Running from Source and Reporting Issues](https://github.com/jackqiuai/cplus-cleaner/wiki/Developer-Guide-EN) | Source launch, building, issue template, licensing |
 
-## 按需求选择功能
+## Choose a feature for your task
 
-| 你的需求 | 建议入口 | 操作后的主要变化 |
+| Goal | Feature | Main effect |
 | --- | --- | --- |
-| 删除已确认不需要的临时数据 | C盘清理 | 删除已选候选文件 |
-| 整理聊天软件占用 | 聊天清理 | 删除选中的受支持缓存或附件 |
-| 把个人大文件放到另一分区 | 大文件搬家 | 文件改到新位置，原路径不会建立联接 |
-| 把已安装软件迁到另一 NTFS 分区 | 软件搬家 | 实际文件迁移，原位置用目录联接访问 |
-| 文件继续保留在原位置，但减少占用 | 软件压缩 | 使用 Windows 透明压缩，效果依内容而异 |
-| 查找内容相同的多份文件 | 重复文件清理 | 按选择删除，同时要求每组至少保留一份 |
-| 删除使用历史 | 隐私清理 | 删除已选的受支持痕迹，不是全盘安全擦除 |
+| Remove temporary data you no longer need | Drive Cleanup | Deletes selected candidate files |
+| Reduce chat-client storage | Chat Cleanup | Deletes selected supported caches or attachments |
+| Relocate personal large files to another partition | Large File Mover | Changes their location; no junction at the original path |
+| Relocate installed software to another NTFS partition | App Mover | Moves actual files and keeps access through an original-path junction |
+| Reduce application storage without changing its path | App Compression | Applies Windows transparent compression; savings vary |
+| Find multiple copies with identical contents | Duplicate Cleanup | Deletes selected copies while requiring at least one retained copy per group |
+| Remove supported usage records | Privacy Cleanup | Deletes selected traces; not a whole-disk secure eraser |
 
-清理在本地进行，不需要账号或云端服务。便携版无需安装 Python；从源码运行才需要 Python 与 Tkinter。
+Cleanup runs locally and does not require an account or cloud service. The packaged application does not require Python; running from source does.

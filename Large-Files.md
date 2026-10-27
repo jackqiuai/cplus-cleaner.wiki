@@ -2,7 +2,7 @@
 
 **简体中文** · [English](https://github.com/jackqiuai/cplus-cleaner/wiki/Large-Files-EN)
 
-[返回说明书首页](https://github.com/jackqiuai/cplus-cleaner/wiki)
+[返回说明书首页](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-ZH)
 
 本功能查找系统盘中符合目录与类型规则、**单文件大于 30 MiB** 的文件（界面写作大于 30MB），按压缩包、安装包、日志、视频、音频、办公文档、临时文件分类。它不是全盘所有类型文件的完整清单。
 

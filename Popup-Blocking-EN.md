@@ -1,6 +1,6 @@
 # Popup Blocker
 
-**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/Popup-Blocking) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-EN)
+**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/Popup-Blocking) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home)
 
 Popup Blocker matches specific application windows against adapted rules and performs the specified action. It is not a general browser ad filter and cannot guarantee blocking every advertisement or popup.
 

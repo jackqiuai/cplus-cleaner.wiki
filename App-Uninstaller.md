@@ -2,7 +2,7 @@
 
 **简体中文** · [English](https://github.com/jackqiuai/cplus-cleaner/wiki/App-Uninstaller-EN)
 
-[返回说明书首页](https://github.com/jackqiuai/cplus-cleaner/wiki)
+[返回说明书首页](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-ZH)
 
 本功能读取 Windows 已注册的卸载信息，调用软件发布者提供的卸载程序。它不是通用强制卸载器，也不保证发现每个便携程序、商店应用或未注册软件。
 

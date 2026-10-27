@@ -1,6 +1,6 @@
 # Privacy Cleanup
 
-**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/Privacy-Cleanup) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-EN)
+**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/Privacy-Cleanup) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home)
 
 Privacy Cleanup organizes supported Windows usage traces, Xunlei/Thunder download history, and Chrome/Edge history. It reports record counts rather than database-file sizes.
 

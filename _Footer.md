@@ -1,4 +1,4 @@
-CPlus Cleaner 1.1.0 · Updated / 更新：2026-10-28 · [English manual](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-EN) · [中文说明书](https://github.com/jackqiuai/cplus-cleaner/wiki/Home) · [Download / 下载](https://github.com/jackqiuai/cplus-cleaner/releases) · [Issues / 反馈](https://github.com/jackqiuai/cplus-cleaner/issues)
+CPlus Cleaner 1.1.0 · Updated / 更新：2026-10-28 · [English manual](https://github.com/jackqiuai/cplus-cleaner/wiki/Home) · [中文说明书](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-ZH) · [Download / 下载](https://github.com/jackqiuai/cplus-cleaner/releases) · [Issues / 反馈](https://github.com/jackqiuai/cplus-cleaner/issues)
 
 Cleanup/deletion bypasses the Recycle Bin. Recovery records are not file-content backups. Actual results depend on your computer.
 

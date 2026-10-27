@@ -1,6 +1,6 @@
 # Download and Quick Start
 
-**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/Getting-Started) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-EN)
+**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/Getting-Started) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home)
 
 ## Requirements
 

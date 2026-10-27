@@ -1,6 +1,6 @@
 # Drive Cleanup
 
-**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/Disk-Cleanup) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-EN)
+**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/Disk-Cleanup) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home)
 
 Drive Cleanup organizes supported caches, temporary files, logs, and application remnants on the Windows system partition. The Chinese name refers to the C: drive, but the actual target is the partition containing Windows.
 

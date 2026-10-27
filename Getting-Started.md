@@ -2,7 +2,7 @@
 
 **简体中文** · [English](https://github.com/jackqiuai/cplus-cleaner/wiki/Getting-Started-EN)
 
-[返回说明书首页](https://github.com/jackqiuai/cplus-cleaner/wiki)
+[返回说明书首页](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-ZH)
 
 ## 运行要求
 

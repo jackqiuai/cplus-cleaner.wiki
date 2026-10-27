@@ -1,6 +1,6 @@
 # Duplicate Cleanup
 
-**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/Duplicate-Files) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-EN)
+**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/Duplicate-Files) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home)
 
 Duplicate Cleanup finds identical contents under a selected directory by comparing file sizes and full-content SHA-256 hashes. Matching names alone do not make files duplicates.
 

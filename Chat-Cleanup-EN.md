@@ -1,6 +1,6 @@
 # Chat Cleanup
 
-**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/Chat-Cleanup) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-EN)
+**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/Chat-Cleanup) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home)
 
 Chat Cleanup groups supported clients and data categories on one page. It recognizes specific directory layouts, not every version of every listed client.
 

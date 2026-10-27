@@ -1,6 +1,6 @@
 # CPlus Cleaner User Manual
 
-**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/Home)
+**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-ZH)
 
 CPlus Cleaner is an open-source Windows disk cleanup and storage management utility. It includes Drive Cleanup, Chat Cleanup, Large File Mover, App Mover, App Compression, Duplicate Cleanup, Privacy Cleanup, App Uninstaller, Popup Blocker, and System Management.
 

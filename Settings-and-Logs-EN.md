@@ -1,6 +1,6 @@
 # Settings and Activity Log
 
-**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/Settings-and-Logs) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-EN)
+**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/Settings-and-Logs) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home)
 
 Open **Settings** from the application menu, change the options, and click **Save settings**. Wait for an active task to finish before saving.
 

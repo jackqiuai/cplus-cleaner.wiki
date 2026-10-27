@@ -2,7 +2,7 @@
 
 **简体中文** · [English](https://github.com/jackqiuai/cplus-cleaner/wiki/Developer-Guide-EN)
 
-[返回说明书首页](https://github.com/jackqiuai/cplus-cleaner/wiki)
+[返回说明书首页](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-ZH)
 
 普通用户直接使用 EXE 即可。以下内容面向需要运行、检查或修改源码的用户。
 

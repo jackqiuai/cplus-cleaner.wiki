@@ -1,6 +1,6 @@
 # App Uninstaller
 
-**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/App-Uninstaller) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-EN)
+**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/App-Uninstaller) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home)
 
 App Uninstaller reads Windows uninstall registrations and launches the publisher's registered uninstaller. It is not a universal forced-removal tool and does not guarantee discovery of every portable program, Store application, or unregistered installation.
 

@@ -1,6 +1,6 @@
 # Backup, Recovery, Updates, and Removal
 
-**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/Backup-and-Recovery) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-EN)
+**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/Backup-and-Recovery) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home)
 
 ## What can be restored?
 

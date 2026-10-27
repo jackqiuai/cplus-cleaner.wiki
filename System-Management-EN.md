@@ -1,6 +1,6 @@
 # System Management
 
-**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/System-Management) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-EN)
+**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/System-Management) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home)
 
 This page separately manages Windows-controlled system items. They are not included in ordinary cache-cleanup totals. Refresh their status before choosing an available operation.
 

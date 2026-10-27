@@ -1,6 +1,6 @@
 # Running from Source and Reporting Issues
 
-**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/Developer-Guide) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-EN)
+**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/Developer-Guide) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home)
 
 Most users can run the packaged EXE. This page is for running, inspecting, or modifying source code.
 

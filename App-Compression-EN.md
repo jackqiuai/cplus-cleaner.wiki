@@ -1,6 +1,6 @@
 # App Compression and Restore
 
-**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/App-Compression) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-EN)
+**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/App-Compression) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home)
 
 App Compression uses Windows transparent compression for eligible installation files. Files remain at their original paths and Windows handles normal access. This does not create a ZIP archive or migrate an application.
 

@@ -1,6 +1,6 @@
 # Large File Mover
 
-**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/Large-Files) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-EN)
+**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/Large-Files) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home)
 
 This feature finds supported file types **larger than 30 MiB per file** on the system partition; the interface labels the threshold as 30MB. Categories include archives, installers, logs, video, audio, office documents, and temporary files. It is not an exhaustive list of every large file or type on the disk.
 

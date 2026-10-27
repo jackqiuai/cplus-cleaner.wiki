@@ -2,7 +2,7 @@
 
 **简体中文** · [English](https://github.com/jackqiuai/cplus-cleaner/wiki/Privacy-Cleanup-EN)
 
-[返回说明书首页](https://github.com/jackqiuai/cplus-cleaner/wiki)
+[返回说明书首页](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-ZH)
 
 隐私清理整理当前支持的 Windows 使用痕迹、迅雷下载历史以及 Chrome / Edge 历史记录，按“条”显示，不按数据库文件大小显示。
 

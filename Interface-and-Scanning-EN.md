@@ -1,6 +1,6 @@
 # Interface and Scanning
 
-**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/Interface-and-Scanning) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-EN)
+**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/Interface-and-Scanning) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home)
 
 ## Feature navigation
 

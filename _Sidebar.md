@@ -1,10 +1,10 @@
 **CPlus Cleaner User Manual / 使用说明书**
 
-[简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/Home) · [English](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-EN)
+[English](https://github.com/jackqiuai/cplus-cleaner/wiki/Home) · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-ZH)
 
 **English**
 
-- [English manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-EN)
+- [English manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home)
 - [Download and Quick Start](https://github.com/jackqiuai/cplus-cleaner/wiki/Getting-Started-EN)
 - [Interface and Scanning](https://github.com/jackqiuai/cplus-cleaner/wiki/Interface-and-Scanning-EN)
 - [Drive Cleanup](https://github.com/jackqiuai/cplus-cleaner/wiki/Disk-Cleanup-EN)
@@ -24,7 +24,7 @@
 
 **简体中文**
 
-- [说明书首页](https://github.com/jackqiuai/cplus-cleaner/wiki)
+- [说明书首页](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-ZH)
 - [下载与快速开始](https://github.com/jackqiuai/cplus-cleaner/wiki/Getting-Started)
 - [界面与扫描](https://github.com/jackqiuai/cplus-cleaner/wiki/Interface-and-Scanning)
 - [C盘清理](https://github.com/jackqiuai/cplus-cleaner/wiki/Disk-Cleanup)

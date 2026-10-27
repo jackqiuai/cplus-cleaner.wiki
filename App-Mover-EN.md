@@ -1,6 +1,6 @@
 # App Mover and Restore
 
-**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/App-Mover) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home-EN)
+**English** · [简体中文](https://github.com/jackqiuai/cplus-cleaner/wiki/App-Mover) · [Manual home](https://github.com/jackqiuai/cplus-cleaner/wiki/Home)
 
 App Mover relocates eligible installation directories from the system partition to another NTFS partition. It leaves a Windows **directory junction** at the original path, allowing access through that path while the actual files reside on the destination partition.
 
